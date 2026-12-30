@@ -22,7 +22,7 @@ Most of my projects start as "this should take an afternoon." Some of them are e
 - **[Overtake](https://github.com/morunai/overtake)**: open-source agent workspaces for your existing Chrome. Your browser, your sessions, any agent.
 - **[Undercut](https://undercut.morunai.com)**: a native Mac home for the real Claude Code CLI. Sessions live in a private tmux server, so closing or crashing a window never kills them. Unofficial, a personal tool.
 - **[Dotspeed](https://github.com/morunai/dotspeed)**: an iPhone speedometer in SwiftUI. GPS and accelerometer fused with a Kalman filter, behind a glowing dot-matrix display.
-- **[Reasoning Tribunal](https://github.com/morunai/reasoning-tribunal)**: auditable multi-LLM decision review, with deterministic arithmetic and replay verification.
+- **[Reasoning Tribunal](https://github.com/morunai/reasoning-tribunal)**: makes AI models argue over a decision and keeps the receipts. Did it beat one model checking its own work? I couldn't show that it did. It did use about 4× the input tokens.
 - **[morunai.com](https://github.com/morunai/morunai.com)**: my personal site. A dot-matrix globe, a waveform player and far too much attention to a gear page.
 
 ## Technically Employable™
